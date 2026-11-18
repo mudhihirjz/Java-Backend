@@ -1,0 +1,4 @@
+SpringBoot Plans->
+Week(1->2): Core Java[OOP, Collections Framework(Lists, Maps, Sets)], Exception Handling.
+Week 3: Build Tools & Database[Maven, PostgresSQL via JDBC]
+Week(4->6): Spring Boot, REST APIs, Spring Data JPA, Spring security(JWT authentication)
